@@ -1,9 +1,13 @@
 
 
-🐺 CerExplorer - The Spirit of the Wilderness
+ #🐺 CerExplorer - The Spirit of the Wilderness
+
+ 
 CerExplorer: Wolf Edition is an immersive, premium landing page dedicated to the world of Gray Wolves. This project focuses on high-end typography, cinematic visuals, and a seamless responsive experience to bring the mystery and power of the wild to the digital world.
 
-✨ Features
+ # ✨ Features
+
+ 
 Premium Design: Built with a "National Geographic" aesthetic using the Cinzel and Lora font families to reflect the wolf's noble nature.
 
 The Pack Gallery: A cinematic hover-effect gallery showcasing the "Alphas" and "Sentinels" of the wilderness.
@@ -16,14 +20,17 @@ Modern UI: A fixed, glass-morphism navigation bar providing a sleek and modern u
 
 Series Expansion: The second installment in the CerExplorer series, showcasing a scalable template design.
 
-🛠️ Built With
+ # 🛠️ Built With
+
+ 
 HTML5: Semantic structure for superior SEO and accessibility.
 
 CSS3: Custom styles, Flexbox, Grid, and Media Queries (Pure CSS, no frameworks used).
 
 Google Fonts: Specialized typography integrated for a luxury, wild feel.
 
-📸 Preview
+ # 📸 Preview
+ 
 
 <img width="1900" height="988" alt="image" src="https://github.com/user-attachments/assets/a58897e7-61aa-4b5a-a072-d2f463ee531f" />
 <img width="1902" height="989" alt="image" src="https://github.com/user-attachments/assets/796b617c-cb53-478e-a0c1-59fd21aa99a4" />
