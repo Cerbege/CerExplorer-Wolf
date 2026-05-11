@@ -1,4 +1,4 @@
-Certainly! Here is the professional, English-language version of the README.md tailored specifically for the wolf project:
+
 
 🐺 CerExplorer - The Spirit of the Wilderness
 CerExplorer: Wolf Edition is an immersive, premium landing page dedicated to the world of Gray Wolves. This project focuses on high-end typography, cinematic visuals, and a seamless responsive experience to bring the mystery and power of the wild to the digital world.
